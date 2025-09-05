@@ -1,0 +1,115 @@
+{
+  "Settings": {
+    "OutputGroups": [
+      {
+        "Name": "Apple HLS",
+        "Outputs": [
+          {
+            "NameModifier": "_360p",
+            "VideoDescription": {
+              "Width": 640,
+              "Height": 360,
+              "CodecSettings": {
+                "H264Settings": {
+                  "FramerateNumerator": 30,
+                  "MaxBitrate": 1200000,
+                  "GopSizeInSeconds": 3,
+                  "MinInterval": 0,
+                  "SceneCutThreshold": 0
+                }
+              }
+            },
+            "AudioDescriptions": [
+              {
+                "CodecSettings": {
+                  "AacSettings": {
+                    "Bitrate": 64000,
+                    "SampleRate": 48000
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "NameModifier": "_540p",
+            "VideoDescription": {
+              "Width": 960,
+              "Height": 540,
+              "CodecSettings": {
+                "H264Settings": {
+                  "FramerateNumerator": 30,
+                  "MaxBitrate": 1500000,
+                  "GopSizeInSeconds": 3,
+                  "MinInterval": 0,
+                  "SceneCutThreshold": 0
+                }
+              }
+            },
+            "AudioDescriptions": [
+              {
+                "CodecSettings": {
+                  "AacSettings": {
+                    "Bitrate": 96000,
+                    "SampleRate": 48000
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "NameModifier": "_720p",
+            "VideoDescription": {
+              "Width": 1280,
+              "Height": 720,
+              "CodecSettings": {
+                "H264Settings": {
+                  "FramerateNumerator": 30,
+                  "MaxBitrate": 4000000,
+                  "GopSizeInSeconds": 3,
+                  "MinInterval": 0,
+                  "SceneCutThreshold": 0
+                }
+              }
+            },
+            "AudioDescriptions": [
+              {
+                "CodecSettings": {
+                  "AacSettings": {
+                    "Bitrate": 128000,
+                    "SampleRate": 48000
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "NameModifier": "_1080p",
+            "VideoDescription": {
+              "Width": 1920,
+              "Height": 1080,
+              "CodecSettings": {
+                "H264Settings": {
+                  "FramerateNumerator": 30,
+                  "MaxBitrate": 8000000, 
+                  "GopSizeInSeconds": 3,
+                  "MinInterval": 0,
+                  "SceneCutThreshold": 0
+                }
+              }
+            },
+            "AudioDescriptions": [
+              {
+                "CodecSettings": {
+                  "AacSettings": {
+                    "Bitrate": 192000,
+                    "SampleRate": 48000
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
